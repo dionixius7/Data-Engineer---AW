@@ -227,3 +227,36 @@ DE-AW/
 ```
 
 ---
+
+
+## .env Example
+```
+# Database Configuration
+DB_HOST=
+DB_PORT=
+DB_USER=
+DB_PASSWORD=
+DB_NAME=
+
+# MySQL Root Password (used by Docker)
+MYSQL_ROOT_PASSWORD=
+
+# Application Configuration
+CSV_FOLDER=./data/csv
+LOG_LEVEL=INFO
+LOG_FILE=./logs/app.log
+
+
+## Scheduler Configuration
+## Jalankan setiap hari jam 07:00
+SCHEDULE_TYPE=daily_at
+SCHEDULE_VALUE=07:00
+
+## Atau setiap 10 menit
+# SCHEDULE_TYPE=every_minutes
+# SCHEDULE_VALUE=10
+
+## Atau setiap 1 jam
+# SCHEDULE_TYPE=every_hours
+# SCHEDULE_VALUE=1
+```
